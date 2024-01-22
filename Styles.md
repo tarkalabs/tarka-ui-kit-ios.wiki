@@ -7,38 +7,42 @@ The default UI Kit theme has the following colors. Customise them by creating yo
 
 **Color: light mode, dark mode**:
 
-`Color.primaryTUI`: `#0052D5`, `#5294FF`
-`Color.secondaryTUI`:
-`Color.tertiary`:
-`Color.error`:
-`Color.success`:
-`Color.warning`:
-`Color.primaryAlt`:
-`Color.secondaryAlt`:
-`Color.tertiaryAlt`:
-`Color.success10`:
-`Color.success20`:
-`Color.error10`:
-`Color.warning10`:
-`Color.onPrimary`:
-`Color.onSecondary`:
-`Color.onTertiary`:
-`Color.onSuccess`:
-`Color.onError`:
-`Color.onSurface`:
-`Color.onBackground`:
-`Color.onPrimaryAlt`:
-`Color.onSecondaryAlt`:
-`Color.onTertiaryAlt`:
-`Color.inputBackground`:
-`Color.inputText`:
-`Color.inputTextDim`:
-`Color.disabledBackground`:
-`Color.disabledContent`:
-`Color.link`:
-`Color.outline`:
-`Color.background`:
-`Color.surface`:
-`Color.surface`:
-`Color.surface`:
+- `Color.primaryTUI`: `#0052D5`, `#5294FF`
+- `Color.secondaryTUI`:
+- `Color.tertiary`:
+- `Color.error`:
+- `Color.success`:
+- `Color.warning`:
+- `Color.primaryAlt`:
+- `Color.secondaryAlt`:
+- `Color.tertiaryAlt`:
+- `Color.success10`:
+- `Color.success20`:
+- `Color.error10`:
+- `Color.warning10`:
+- `Color.onPrimary`:
+- `Color.onSecondary`:
+- `Color.onTertiary`:
+- `Color.onSuccess`:
+- `Color.onError`:
+- `Color.onSurface`:
+- `Color.onBackground`:
+- `Color.onPrimaryAlt`:
+- `Color.onSecondaryAlt`:
+- `Color.onTertiaryAlt`:
+- `Color.inputBackground`:
+- `Color.inputText`:
+- `Color.inputTextDim`:
+- `Color.disabledBackground`:
+- `Color.disabledContent`:
+- `Color.link`:
+- `Color.outline`:
+- `Color.background`:
+- `Color.surface`:
+- `Color.surface50`:
+- `Color.surfaceVariant`:
+- `Color.surfaceVariantHover`:
+- `Color.surfaceHover`:
+- `Color.constantDark`:
+- `Color.constantLight`:
 
