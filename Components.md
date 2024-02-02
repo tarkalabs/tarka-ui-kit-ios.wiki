@@ -94,58 +94,92 @@ Useful for entering email subject lines.
 
 ### TUIFloatingActionButton
 
+![TUIFloatingActionButton](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/d51cc4cd-c84e-46f3-9d3a-7ffde770f49a)
+
 ### TUIIconButton
 Buttons containing only icons, to be used in toolbars and other places where space is a premium.
+
+![TUIIconButton](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2d46595a-0686-4526-9efc-2456edda24fc)
 
 ### TUIInputField
 Component for text input, with a title and multiple configuration options - including trailing action buttons, focus highlighting, error or other helper text, and more.
 
-### TUIMenuItem
-Component for displaying options for selection in a `TUIMobileOverlayMenu`
+![TUIInputField](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/b455d35a-581b-4f84-b82c-331c9f8bd31d)
+
+### TUIMobileOverlayMenu / TUIMenuItem
+`TUIMobileOverlayMenu` can be used to display semi-modal menus. Use `TUIMenuItem` for individual menu options.
+
+![TUIMobileOverlayItem](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/82f53512-c4f6-45de-b5a5-5d1bf2860896)
 
 ### TUINavigationRow
 Depicts items that navigate to other screens when tapped.
 
+![TUINavigationRow](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/88a78f68-716d-48e1-8b93-1240f8ef915a)
+
+
 ### TUIMobileButtonBlock
 `TUIMobileButtonBlock` is a component that shows TUIButtons in a horizontal stack. The view can be customized with different styles, to configure the position of buttons, and its width
+
+![TUIMobileButtonBlock](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/924a13b6-797c-4109-87bd-3ea9d2cd4569)
+
 
 ### TUIMobileOverlayFooter
 Use `TUIMobileOverlayFooter` to display a list of actions at the bottom of an overlay. You can add any number of actions to the footer using the `OverlayFooterActionBuilder` closure. Each action is represented by an `TUIOverlayFooterAction` object, which contains an icon and a closure to be executed when the action is tapped.
 
+![TUIMobileOverlayFooter](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/c2803180-fefe-4d65-8126-5d84a6387be1)
+
+
 ### TUIMobileOverlayHeader
 Use `TUIMobileOverlayFooter` to display the title at the top of an overlay. 
 
-### TUIMobileOverlayMenu
-`TUIMobileOverlayMenu` can be used to display semi-modal menus. Use `TUIMenuItem` for individual menu options.
+![TUIMobileOverlayHeader](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/abd31019-809f-423b-8197-aaf9c557cf05)
 
 ### TUIRadioButton / TUIRadioRow
 When presenting the user with multiple choices requiring a single selection, TUIRadioRow can be used.
 
+![TUIRadioRow](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/b6180263-95db-455c-9665-b94790c00397)
+
+
 ### TUISearchBar
 `TUISearchBar` is a SwiftUI view that used for search in a navigation bar. The view can be customized with placeholder, back and right bar button items
+
+![TUISearchBar](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/8020b6ad-5f37-47a0-af60-75300cb37a40)
+
 
 ### TUISelectionCard
 `TUISelectionCard` is a  container view that displays title and description with selection color
 
+![TUISelectionCard](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/2e6d2af5-92ff-4890-9ba0-f9fd8286cca1)
+
 ### TUISnackBar
 A view that displays a message for a brief period of time and then disappears automatically. Use a snackbar to display a brief message at the bottom of the screen. Snackbars appear above all other elements on screen and only one can be displayed at a time.
 
-### TUIStatusIndicator
-Component to indicate the online/offline status of a user
+![TUISnackBar](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/75c82d85-f1ae-40d7-8c4f-accf22ce5135)
 
 ### TUITab
-
+![TUITab](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/69ab66d9-f236-4a1b-b0d5-0a5d22d76976)
 
 ### TUITabBar
 A custom TabBar view that displays a list of tabs with a selection indicator. The TUITabBar view takes an array of tabs and a binding to a selected tab. The selected tab is highlighted with a selection indicator.
 
+![TUITabBar](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/601dc6d7-9285-4239-b287-ce14b6f006fd)
+
 ### TUITableCell
-`TUITableCell` can be used to display items in a grid-like manner
+`TUITableCell` can be used to display items in a grid-like manner.
+
+![TUITableCell](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/3a00b9b2-d91e-4562-86ee-30e46cda673a)
 
 ### TUITag
+
+![TUITag](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/c92e2f3f-3f38-4647-b412-a1eefdb5ed37)
 
 
 ### TUITextRow
 `TUITextRow` is a SwiftUI view that displays a title and an optional description in a vertical stack. The view can be customized with different styles, such as displaying only the title or displaying both the title and description.
 
+![TUITextRow](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/f0cc1db8-42ff-4637-804b-a3a991e8c1de)
+
+
 ### TUIToggleRow
+
+
