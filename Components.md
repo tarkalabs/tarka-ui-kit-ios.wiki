@@ -93,6 +93,7 @@ Useful for entering email subject lines.
 ![TUIEmailSubjectField](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/287cefb3-9153-4e06-b1c4-2785d355cf4e)
 
 ### TUIFloatingActionButton
+Floating action button with customisable sizes, colors and icons.
 
 ![TUIFloatingActionButton](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/d51cc4cd-c84e-46f3-9d3a-7ffde770f49a)
 
@@ -170,6 +171,7 @@ A custom TabBar view that displays a list of tabs with a selection indicator. Th
 ![TUITableCell](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/3a00b9b2-d91e-4562-86ee-30e46cda673a)
 
 ### TUITag
+Useful for showing contextual information that is read-only.
 
 ![TUITag](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/c92e2f3f-3f38-4647-b412-a1eefdb5ed37)
 
@@ -180,6 +182,9 @@ A custom TabBar view that displays a list of tabs with a selection indicator. Th
 ![TUITextRow](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/f0cc1db8-42ff-4637-804b-a3a991e8c1de)
 
 
-### TUIToggleRow
+### TUIToggleSwitch
+Customised switch control matching the Tarka UI Kit theme, with enabled and disabled styles
+
+![TUISwitch](https://github.com/tarkalabs/tarka-ui-kit-ios/assets/1251693/66220299-cba4-4f7d-aa3e-1898b9d10baf)
 
 
